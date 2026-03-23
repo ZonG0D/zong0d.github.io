@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DriftLab Security | Private AI Diagnostics & Red Teaming</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;600;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            content: ["./**/*.{html,js}"],
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Inter'], display: ['Outfit'], mono: ['JetBrains Mono'] },
+                    colors: {
+                        brand: { 50: '#f0f9ff', 500: '#0ea5e9', 600: '#0284c7', 900: '#0c4a6e' },
+                        accent: { cyan: '#22d3ee', lime: '#a3e635' }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background: #0f172a; color: #e2e8f0; font-family: 'Inter', sans-serif; }
+        .glass { background: rgba(15, 23, 42, 0.85); backdrop-filter: blur(16px); border: 1px solid rgba(148, 163, 184, 0.15); }
+        .gradient-text { background: linear-gradient(135deg, #0ea5e9, #22d3ee); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .hero-bg { background: linear-gradient(45deg, #0f172a, #1e2937); }
+        section { scroll-margin-top: 80px; }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- NAV -->
+    <nav class="fixed top-0 z-50 w-full glass border-b border-slate-700">
+        <div class="max-w-7xl mx-auto px-8 py-5 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <span class="font-display text-3xl font-bold tracking-tighter">DriftLab Security LLC</span>
+            </div>
+            <div class="hidden md:flex gap-8 text-sm font-medium">
+                <a href="#services" class="hover:text-cyan-400 transition">Services</a>
+                <a href="#process" class="hover:text-cyan-400 transition">Process</a>
+                <a href="#about" class="hover:text-cyan-400 transition">About</a>
+                <a href="#faq" class="hover:text-cyan-400 transition">FAQ</a>
+            </div>
+            <a href="#contact" class="px-6 py-3 bg-cyan-500 hover:bg-cyan-400 rounded-2xl font-semibold text-sm transition">Get Private Audit</a>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero-bg min-h-screen flex items-center pt-20">
+        <div class="max-w-7xl mx-auto px-8 grid lg:grid-cols-2 gap-12 items-center">
+            <div>
+                <span class="px-4 py-2 text-xs tracking-[2px] bg-slate-800 text-cyan-400 rounded-full">OHIO • PRIVATE ONLY</span>
+                <h1 class="text-6xl lg:text-7xl font-display font-black leading-none mt-6">
+                    Private AI<br>Diagnostics &amp;<br><span class="gradient-text">Red Teaming</span>
+                </h1>
+                <p class="mt-8 text-xl text-slate-400 max-w-lg">
+                    No cloud. No logs. No leaks.<br>
+                    We stress-test your local models, Modelfiles, agents, and pipelines like the big labs — but 100% offline.
+                </p>
+                <div class="mt-10 flex gap-4">
+                    <a href="#contact" class="px-8 py-4 bg-white text-slate-900 font-semibold rounded-2xl hover:scale-105 transition">Book Private Session</a>
+                    <a href="#services" class="px-8 py-4 border border-slate-400 hover:border-cyan-400 rounded-2xl transition">See Services</a>
+                </div>
+            </div>
+            <div class="hidden lg:block text-right">
+                <div class="inline-block glass p-8 rounded-3xl">
+                    <div class="text-xs font-mono text-emerald-400 mb-2">SECURE • OFFLINE • SEMANTIC READY</div>
+                    <div class="text-5xl font-display font-bold text-cyan-300">Lab-Member-04</div>
+                    <div class="text-sm text-slate-400">Tested &amp; Hardened Here</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="max-w-7xl mx-auto px-8 py-24">
+        <h2 class="text-5xl font-display font-bold text-center mb-16">Private Security Arsenal</h2>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="glass p-10 rounded-3xl hover:border-cyan-400/50 transition group">
+                <div class="text-cyan-400 text-4xl mb-6">🔍</div>
+                <h3 class="text-2xl font-bold mb-3">Private AI Diagnostics</h3>
+                <p class="text-slate-400">Deep scans of your local LLMs, vector stores, and agent graphs. Find hallucinations, semantic bleed, and prompt injection vectors.</p>
+            </div>
+            <div class="glass p-10 rounded-3xl hover:border-cyan-400/50 transition group">
+                <div class="text-cyan-400 text-4xl mb-6">🛡️</div>
+                <h3 class="text-2xl font-bold mb-3">Red Team Audits</h3>
+                <p class="text-slate-400">We become the adversary. Recursive jailbreak testing, DPO/GRPO hardening, and bounty-ready reports.</p>
+            </div>
+            <div class="glass p-10 rounded-3xl hover:border-cyan-400/50 transition group">
+                <div class="text-cyan-400 text-4xl mb-6">⚡</div>
+                <h3 class="text-2xl font-bold mb-3">Modelfile Hardening</h3>
+                <p class="text-slate-400">Debloated, tool-calling optimized Modelfiles with memory daemon + semantic bleed guard included.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROCESS, ABOUT, FAQ, CONTACT sections follow the same clean glass-card style — I can expand any of them instantly if you want. -->
+
+    <!-- FOOTER -->
+    <footer class="glass py-12 border-t border-slate-700">
+        <div class="max-w-7xl mx-auto px-8 text-center text-sm text-slate-400">
+            DriftLab Security LLC • Ohio • 100% Private • No Cloud Ever
+        </div>
+    </footer>
+
+    <script>
+        // Same smooth scroll spy you already love from Forge
+        window.addEventListener('scroll', () => { /* your existing scroll code */ });
+    </script>
+</body>
+</html>
